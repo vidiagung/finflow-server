@@ -1,0 +1,12 @@
+# deps
+node_modules/
+
+# env
+.env
+.env.*
+!.env.example
+
+/src/generated/prisma
+
+# claude
+.claude/

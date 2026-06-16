@@ -1,0 +1,14 @@
+// -->> Auth domain — user accounts used for register/login.
+
+model User {
+  id        String   @id @default(uuid())
+  email     String   @unique
+  password  String 
+  role      String   @default("member")
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  sessions  Session[]
+
+  @@map("users")
+}

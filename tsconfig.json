@@ -1,0 +1,25 @@
+{
+  "compilerOptions": {
+    // Environment / target (Bun + ESM)
+    "lib": ["ESNext"],
+    "target": "ESNext",
+    "module": "Preserve",
+    "moduleResolution": "bundler",
+    "moduleDetection": "force",
+    "allowImportingTsExtensions": true,
+    "verbatimModuleSyntax": true,
+    "noEmit": true,
+
+    // Bun globals (fixes "Cannot find name 'Bun'")
+    "types": ["bun"],
+
+    // JSX via Hono
+    "jsx": "react-jsx",
+    "jsxImportSource": "hono/jsx",
+
+    // Strictness
+    "strict": true,
+    "skipLibCheck": true,
+    "noFallthroughCasesInSwitch": true
+  }
+}
