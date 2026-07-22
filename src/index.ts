@@ -22,7 +22,7 @@ app.use(
 )
 
 app.get('/', (c) => {
-  return c.text('Hello Hono!')
+  return c.text('Hello buddy, hope you\'re having a great day!')
 })
 
 app.get('/health', (c) => c.json({ status: 'ok' }))
