@@ -1,6 +1,6 @@
 import { prisma } from '../src/lib/prisma'
 
-// -->> User test dummy — login-nya tetap lewat database (password di-hash).
+// -->> User test dummy
 const seedUsers = [
   { email: 'admin@financialflow.com', password: 'admin123', role: 'admin' },
   { email: 'user@financialflow.com', password: 'user123', role: 'member' },
